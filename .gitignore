@@ -1,0 +1,20 @@
+.DS_Store
+
+# Xcode build outputs
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager, if the project later adopts it
+.build/
+
+# Local logs and temporary diagnostics
+*.log
+
+# Generated icon work files. Keep codexRightMouse.icns and codexRightMouse-source.png.
+App/Resources/codexRightMouse-1024.png
+App/Resources/codexRightMouse-checker-preview.png
+App/Resources/codexRightMouse-transparent.png
+App/Resources/codexRightMouse.tiff
+App/Resources/codexRightMouse.iconset/
